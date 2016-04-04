@@ -1,0 +1,8 @@
+Welcome to the pushStateTree wiki!
+
+### Develop return stats
+
+* **AntonioSchmidt**
+ * 4 for Tests
+ * 1 for Karma support implementation
+ * 5 for Tests on isInt
