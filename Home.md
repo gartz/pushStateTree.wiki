@@ -6,3 +6,4 @@ Welcome to the pushStateTree wiki!
  * 4 for Tests
  * 1 for Karma support implementation
  * 5 for Tests on isInt
+ * 3 for Tests on parent-group
